@@ -12,6 +12,19 @@ Staff can run the office. Staff cannot edit roles and cannot delete accounts. Th
 
 The seeded member has a personal best of 480 and one dawn reading of 190, which is 40 percent and marked care.
 
+Website: https://imrandev.bd
+
+## Features
+
+- **Personal best.** You type the best. Peak Slip will not raise it when a later blow is higher.
+- **Percent.** Each number is stored with the rounded percent of that best.
+- **Today.** The latest number dated today is the one the today page judges. Under 50 percent, it says seek care.
+- **Sessions.** Dawn, day, dusk, and extra are clock labels so a CSV stays readable.
+- **CSV.** Export your own slip, or, with permission, every slip on the install.
+- **PEAK_BAND.** A job rescores one number or a whole slip against the current personal best.
+- **bandEnabled.** Turn the flag off and the job records a skip. Stored bands stay as they were.
+- **Roles.** Admin, staff, and member. Delete-account and edit-role stay with admins.
+
 ## Stack
 
 Next.js 15, TypeScript, Tailwind CSS, Prisma, SQLite, bcryptjs, and jose. Roles and a Job table are included. The only job type is `PEAK_BAND`.
